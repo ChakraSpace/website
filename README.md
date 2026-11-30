@@ -33,5 +33,6 @@ fine to commit.
 
 ## Publishing
 
-Planned: Cloudflare Pages, connected to this repository, so every push to
-`main` goes live and other branches get preview links. Not set up yet.
+Hosted on GitHub Pages from the `main` branch of this repository. Every push to
+`main` goes live within a minute or two. The `CNAME` file tells GitHub the
+custom domain (chakraspace.in); don't delete it.
