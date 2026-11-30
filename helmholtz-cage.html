@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Helmholtz cage — ChakraSpace</title>
+  <meta name="description" content="Three-axis Helmholtz cage for magnetic field simulation, magnetometer calibration and magnetorquer testing.">
+  <meta property="og:title" content="Helmholtz cage — ChakraSpace">
+  <meta property="og:description" content="Three-axis Helmholtz cage for magnetic field simulation, magnetometer calibration and magnetorquer testing.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chakraspace.in/helmholtz-cage.html">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="nebula" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="name" href="index.html"><b>Chakra</b>Space</a>
+      <nav>
+        <a href="products.html" aria-current="page">Products</a>
+        <a class="nav-cta" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="crumbs"><a href="index.html">Home</a> / <a href="products.html">Products</a> / Helmholtz cage</p>
+        <p class="eyebrow">Magnetic testing</p>
+        <h1>Helmholtz cage</h1>
+        <p class="lead">A three-axis magnetic field simulator that cancels the local field and reproduces the field a satellite sees along its orbit.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap product-top">
+        <div class="gallery reveal">
+          <div class="photo framed">Photo coming soon</div>
+          <div class="thumbs">
+            <div class="photo framed">Detail</div>
+            <div class="photo framed">Detail</div>
+            <div class="photo framed">Detail</div>
+          </div>
+        </div>
+        <div class="prose reveal">
+          <h2>Overview</h2>
+          <p>Three orthogonal pairs of coils create a uniform magnetic field in the centre of the cage. A magnetometer measures the field and a controller drives the coil currents, so the cage can hold a set field or play back a changing one.</p>
+          <p>Fed with an orbit, the cage reproduces the field a satellite would see as it flies, which makes it possible to test magnetic sensors and control in the lab.</p>
+          <ul class="checklist">
+            <li>Earth field cancellation</li>
+            <li>Static and time-varying fields on three axes</li>
+            <li>Orbit field playback from a geomagnetic model</li>
+            <li>Closed-loop control with a reference magnetometer</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="contact.html?product=helmholtz-cage">Request a quote</a>
+            <a class="btn btn-ghost" href="contact.html?product=custom">Custom requirement</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Specifications</p>
+          <h2>Standard configuration</h2>
+        </div>
+        <!-- PLACEHOLDER VALUES: replace with confirmed specifications before launch -->
+        <div class="spec-wrap reveal">
+          <div class="spec">
+            <h3>Coils and field</h3>
+            <table>
+              <tr><th>Coil geometry</th><td>3-axis square Helmholtz pairs</td></tr>
+              <tr><th>Cage size</th><td>1.5 m × 1.5 m × 1.5 m</td></tr>
+              <tr><th>Uniform test volume</th><td>300 mm cube</td></tr>
+              <tr><th>Field uniformity</th><td>Better than ±1 %</td></tr>
+              <tr><th>Field range</th><td>±200 µT per axis</td></tr>
+              <tr><th>Field resolution</th><td>10 nT</td></tr>
+            </table>
+          </div>
+          <div class="spec">
+            <h3>Control and interfaces</h3>
+            <table>
+              <tr><th>Control</th><td>Closed loop, fluxgate magnetometer</td></tr>
+              <tr><th>Field stability</th><td>±20 nT</td></tr>
+              <tr><th>Update rate</th><td>Up to 10 Hz</td></tr>
+              <tr><th>Power supplies</th><td>Bipolar, programmable</td></tr>
+              <tr><th>Orbit simulation</th><td>IGRF model, TLE input</td></tr>
+              <tr><th>Interface</th><td>Ethernet / USB, Python and MATLAB API</td></tr>
+            </table>
+          </div>
+        </div>
+        <p class="fine">Indicative values for the standard configuration. Final specifications depend on your requirement and are confirmed in the quotation.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow">Applications</p>
+          <h2>What you can test</h2>
+        </div>
+        <div class="apps reveal">
+          <div class="app"><h4>Magnetometer calibration</h4><p>Bias, scale factor and alignment checks against a known field.</p></div>
+          <div class="app"><h4>Magnetorquer testing</h4><p>Dipole moment and response measurements on the bench.</p></div>
+          <div class="app"><h4>Magnetic control</h4><p>Detumbling and B-dot control with the orbit field played back.</p></div>
+          <div class="app"><h4>Combined tests</h4><p>With an air bearing platform inside the cage for full closed-loop runs.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="wrap">
+        <div class="cta-band reveal">
+          <h2>Need a larger test volume?</h2>
+          <p>Cage size, field range and control options can be adapted to your satellite and lab space.</p>
+          <div class="hero-actions" style="justify-content:center">
+            <a class="btn btn-primary" href="contact.html?product=helmholtz-cage">Request a quote</a>
+            <a class="btn btn-ghost" href="contact.html?product=custom">Discuss a custom build</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="name" href="index.html"><b>Chakra</b>Space</a>
+          <p>Ground test equipment for satellites.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="air-bearing.html">Air bearing platform</a></li>
+            <li><a href="helmholtz-cage.html">Helmholtz cage</a></li>
+            <li><a href="products.html">All products</a></li>
+            <li><a href="index.html#custom">Custom requirements</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="legal.html">Legal &amp; privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal-line">
+        <p>© <span id="year">2026</span> Chakraspace Private Limited · CIN U30300UP2026PTC254332</p>
+        <p>Regd. Office: 75/124, Ranjeet Purwa, Dhankutti, Nayaganj, Kanpur Nagar – 208001, Uttar Pradesh, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>

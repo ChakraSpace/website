@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — ChakraSpace</title>
+  <meta name="description" content="Request a quote for air bearing platforms, Helmholtz cages or custom satellite test equipment.">
+  <meta property="og:title" content="Contact — ChakraSpace">
+  <meta property="og:description" content="Request a quote for air bearing platforms, Helmholtz cages or custom satellite test equipment.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chakraspace.in/contact.html">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="nebula" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="name" href="index.html"><b>Chakra</b>Space</a>
+      <nav>
+        <a href="products.html">Products</a>
+        <a class="nav-cta" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="wrap">
+        <p class="eyebrow">Contact</p>
+        <h1>Request a quote or ask a question</h1>
+        <p class="lead">Tell us about your satellite and what you need to test. Standard products or custom builds, we'll get back to you with a suggestion and a quotation.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:0">
+      <div class="wrap contact-grid">
+        <ul class="info-list reveal">
+          <li>
+            <div class="label">Email</div>
+            <div class="value"><a href="mailto:contact@chakraspace.in">contact@chakraspace.in</a></div>
+          </li>
+          <li>
+            <div class="label">Location</div>
+            <div class="value">Kanpur, Uttar Pradesh, India</div>
+          </li>
+          <li>
+            <div class="label">Response time</div>
+            <div class="value">Usually within two working days</div>
+          </li>
+        </ul>
+
+        <!-- Web3Forms access key for contact@chakraspace.in (public by design) -->
+        <form id="contact-form" class="panel reveal" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="f56cb447-f033-499a-b9fe-8e6a30beb8e3">
+          <input type="hidden" name="subject" value="Website enquiry">
+          <input type="hidden" name="from_name" value="chakraspace.in">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+
+          <div class="row2">
+            <label>Name
+              <input type="text" name="name" required autocomplete="name">
+            </label>
+            <label>Email
+              <input type="email" name="email" required autocomplete="email">
+            </label>
+          </div>
+          <div class="row2">
+            <label><span>Organisation <span class="opt">(optional)</span></span>
+              <input type="text" name="organisation" autocomplete="organization">
+            </label>
+            <label><span>Phone <span class="opt">(optional)</span></span>
+              <input type="tel" name="phone" autocomplete="tel">
+            </label>
+          </div>
+          <label>I'm interested in
+            <select name="interest">
+              <option value="quote">Request a quote</option>
+              <option value="air-bearing">Air bearing platform</option>
+              <option value="helmholtz-cage">Helmholtz cage</option>
+              <option value="custom">Custom requirement</option>
+              <option value="other">Something else</option>
+            </select>
+          </label>
+          <label>Message
+            <textarea name="message" rows="6" required placeholder="Satellite size, what you want to test, timeline…"></textarea>
+          </label>
+
+          <button class="btn btn-primary" type="submit">Send enquiry</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="privacy">We use the details you send only to reply to you. See our <a href="legal.html#privacy">privacy policy</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a class="name" href="index.html"><b>Chakra</b>Space</a>
+          <p>Ground test equipment for satellites.</p>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="air-bearing.html">Air bearing platform</a></li>
+            <li><a href="helmholtz-cage.html">Helmholtz cage</a></li>
+            <li><a href="products.html">All products</a></li>
+            <li><a href="index.html#custom">Custom requirements</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="legal.html">Legal &amp; privacy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal-line">
+        <p>© <span id="year">2026</span> Chakraspace Private Limited · CIN U30300UP2026PTC254332</p>
+        <p>Regd. Office: 75/124, Ranjeet Purwa, Dhankutti, Nayaganj, Kanpur Nagar – 208001, Uttar Pradesh, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="site.js"></script>
+</body>
+</html>
